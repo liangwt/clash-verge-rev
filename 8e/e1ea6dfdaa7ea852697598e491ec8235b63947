@@ -1,0 +1,19 @@
+scripts/macos/test_dns.sh
+  s_9e29a87ff6c71e::t_c1a21ee148b4b1 21-27,52-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8ee1ea6dfdaa7ea852697598e491ec8235b63947",
+  "prompts": {},
+  "sessions": {
+    "s_9e29a87ff6c71e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296b4-480e-7f40-8dbf-4e8e15944804",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liangwt <liang.w.t@foxmail.com>"
+    }
+  }
+}
